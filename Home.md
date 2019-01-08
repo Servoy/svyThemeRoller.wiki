@@ -41,7 +41,7 @@ When nesting responsive form using tab/tabless panels, the inner form usually ha
 
 Most of the classes supports branded colors (see [branded classes](#branded-classes)).
 Branded colors defines the color schema for the branded classes selector; use branded selectors to highlight specific elements of your solutions, for instance you can use the selector .btn-danger on the delete button to color it as red.
-For each branded color variable there is a @_brand_-color-inverse which is used to create a color contrast between the background and foregroug.
+For each branded color variable there is a @_brand_-color-inverse which is used to create a color contrast between the background and foreground.
 
 | Brands              | summary |
 | :---------------------------- |:------|
@@ -58,9 +58,10 @@ Branding colors can be used in different class selectors, the following class se
 | class selector              | summary                   |
 | :---------------------------- | :------------------------ |
 | bg-primary | sets the background color (and default color) |
-| btn-primary | sets the style of a button (color & background) |
+| btn-primary | sets the style of a button (background & color) |
+| btn-primary-outline | sets the style of a button (color & background) |
 | text-primary | sets the color of a text |
-| label-primary | Not Defined Yet |
+| form-primary | sets the background color of an input field |
 
 ## Background colors
 | class selector              | summary                   |
