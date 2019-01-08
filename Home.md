@@ -4,19 +4,11 @@ Welcome to the svyThemeRoller wiki!
 
 When nesting responsive form using tab/tabless panels, the inner form usually have an extra 15px margin left & right. To remove the margin set the styleClass margin-reset
 
-**margin-reset**: to be used on tabs/tabless when containing a nested responsive form having row has top layout container
-
-## General
-
 | class selector              | summary                   |
 | :---------------------------- | :------------------------ |
-| . | |
-| . | |
-| . | |
-| . | |
-| . | |
-| . | |
+| margin-reset** | to be used on tabs/tabless when containing a nested responsive form having row has top layout container |
 
+## General
 
 | class selector              | summary                   |
 | :---------------------------- | :------------------------ |
@@ -43,35 +35,55 @@ When nesting responsive form using tab/tabless panels, the inner form usually ha
 | clickable | |
 | clickable-hover | |
 
-## Colors
+## Colors & Branded classes
 
-Related to colors most of the classes supports branding colors:
+Most of the classes supports branding colors (see [branded classes](#branded-classes))
 
-primary: the SIT green color
-tertiary: the SIT gray
-warning: the SIT orange
-info: the SIT blue
-danger: red
-success: ?
-Branded Classes
-Branding colors can be used in different class selectors
+| Brands              |
+| :---------------------------- |
+| primary |
+| tertiary |
+| success |
+| info |
+| danger |
+| warning |
 
-bg-primary : sets the background color (and default color)
-btn-primary : sets the style of a button (color & background)
-text-primary : sets the color of a text
-label-primary : Not Defined Yet
+### Branded Classes
+Branding colors can be used in different class selectors, the following class selectors supports the branded colors.
+
+| class selector              | summary                   |
+| :---------------------------- | :------------------------ |
+| bg-primary : sets the background color (and default color)
+| btn-primary : sets the style of a button (color & background)
+| text-primary : sets the color of a text
+| label-primary : Not Defined Yet
 
 
 ## Typography
 
-clickable : shows a pointer cursor
-text-uppercase
-text-lowercase
-h1,h2,h3,h4,h5,h6 : sets the font size
-line-lg|md|sm|xs sets the line-height to 40, 32, 18, 12 px
-Buttons
+| class selector              | summary                   |
+| :---------------------------- | :------------------------ |
+| clickable | shows a pointer cursor |
+| clickable-hover | shows a pointer cursor with a darker background color during hover and focus |
+| text-uppercase | |
+| text-lowercase | |
+| h1,h2,h3,h4,h5,h6 | sets the font size |
+| line-lg,md,sm,xs | sets the line-height to 40, 32, 18, 12 px |
 
-btn-circle: a perfectly round button
-btn-round: button with extremely rounded borders
-btn-lg : large button
-Images
+## Buttons
+
+| class selector              | summary                   |
+| :---------------------------- | :------------------------ |
+| btn-circle | a perfectly round button |
+| btn-round | button with extremely rounded borders |
+| btn-lg | large button |
+
+
+| class selector              | summary                   |
+| :---------------------------- | :------------------------ |
+| . | |
+| . | |
+| . | |
+| . | |
+| . | |
+| . | |
