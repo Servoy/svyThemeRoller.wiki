@@ -53,10 +53,10 @@ Branding colors can be used in different class selectors, the following class se
 
 | class selector              | summary                   |
 | :---------------------------- | :------------------------ |
-| bg-primary : sets the background color (and default color)
-| btn-primary : sets the style of a button (color & background)
-| text-primary : sets the color of a text
-| label-primary : Not Defined Yet
+| bg-primary | sets the background color (and default color) |
+| btn-primary | sets the style of a button (color & background) |
+| text-primary | sets the color of a text |
+| label-primary | Not Defined Yet |
 
 
 ## Typography
@@ -77,6 +77,7 @@ Branding colors can be used in different class selectors, the following class se
 | btn-circle | a perfectly round button |
 | btn-round | button with extremely rounded borders |
 | btn-lg | large button |
+
 
 
 | class selector              | summary                   |
