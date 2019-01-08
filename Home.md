@@ -6,7 +6,7 @@ When nesting responsive form using tab/tabless panels, the inner form usually ha
 
 | class selector              | summary                   |
 | :---------------------------- | :------------------------ |
-| margin-reset** | to be used on tabs/tabless when containing a nested responsive form having row has top layout container |
+| margin-reset | to be used on tabs/tabless when containing a nested responsive form having row has top layout container |
 
 ## General
 
@@ -85,7 +85,7 @@ Selector applicables on labels and icons
 | font-weight-bold | |
 | h1,h2,h3,h4,h5,h6 | sets the font size |
 | line-lg,md,sm,xs | sets the line-height to 40, 32, 18, 12 px |
-| text-__brand__ | use the branded color as foreground |
+| text-_brand_ | use the branded color as foreground |
 
 ## Buttons
 
@@ -107,8 +107,8 @@ Selector applicables on buttons
 
 | Input Fields class selector   | summary    |
 | :---------------------------- | :------------------------ |
-| text-_brand _| use the branded color as foreground for input fields |
-| form-_brand _| use the branded color as background for input fields |
+| text-_brand_ | use the branded color as foreground for input fields |
+| form-_brand_ | use the branded color as background for input fields |
 | form-invalid | used to mark an input field as invalid |
 
 ## Checkgroups
