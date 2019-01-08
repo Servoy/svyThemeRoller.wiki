@@ -101,7 +101,6 @@ Selector applicables on buttons
 | text-lowercase | |
 | text-underline | |
 | font-weight-bold | |
-| h1,h2,h3,h4,h5,h6 | sets the font size |
 
 ## Input Fields
 
