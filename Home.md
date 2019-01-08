@@ -34,6 +34,8 @@ When nesting responsive form using tab/tabless panels, the inner form usually ha
 | padding-top-30,bottom,left,right | |
 | clickable | |
 | clickable-hover | |
+| inactive | sets an opacity of 0.6 to indicate an inactive element of container |
+
 
 ## Colors & Branded classes
 
@@ -93,13 +95,28 @@ Selector applicables on buttons
 | :---------------------------- | :------------------------ |
 | btn-round | button with extremely rounded borders |
 | btn-xs,sm,md,lg | an extra small, small, medium (default) and large button |
-| btn-__brand__ | use the branded color for the button background |
-| btn-outline-__brand__ | use the branded color for the button foregrounds and the inverse branded color for the background |
+| btn-_brand_ | use the branded color for the button background |
+| btn-outline-_brand_ | use the branded color for the button foregrounds and the inverse branded color for the background |
 | text-uppercase | |
 | text-lowercase | |
 | text-underline | |
 | font-weight-bold | |
 | h1,h2,h3,h4,h5,h6 | sets the font size |
+
+## Input Fields
+
+| Input Fields class selector   | summary    |
+| :---------------------------- | :------------------------ |
+| text-_brand _| use the branded color as foreground for input fields |
+| form-_brand _| use the branded color as background for input fields |
+| form-invalid | used to mark an input field as invalid |
+
+## Checkgroups
+
+| Checkgroups class selector   | summary    |
+| :---------------------------- | :------------------------ |
+| check-horizontal | use the branded color as foreground for input fields |
+| check-spacing-10,20,30 | sets spacing across radio or check for a checkgroup |
 
 ## Navbar
 
