@@ -17,7 +17,6 @@ When nesting responsive form using tab/tabless panels, the inner form usually ha
 | full-height | |
 | width-auto | |
 | no-border | |
-| border | |
 | border-default | |
 | border-top,border-bottom,border-right,border-left | |
 | margin-10 | |
