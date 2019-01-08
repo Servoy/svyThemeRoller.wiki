@@ -84,7 +84,6 @@ Selector applicables on labels and icons
 | text-underline | |
 | font-weight-bold | |
 | h1,h2,h3,h4,h5,h6 | sets the font size |
-| line-lg,md,sm,xs | sets the line-height to 40, 32, 18, 12 px |
 | text-_brand_ | use the branded color as foreground |
 
 ## Buttons
