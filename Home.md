@@ -29,6 +29,8 @@ For example you can change the value of the @main-color variable to use a differ
 ....
 </pre>
 
+For further details see the Servoy wiki page [Styling with LESS (using default shipped servoy less file)](https://wiki.servoy.com/pages/viewpage.action?pageId=31752222)
+
 # CSS Theme classes
 
 The Servoy themes provides a set of utilities classes which can be applied to Servoy elements. See below the list of classes which can be used when the LESS theme is enabled.
