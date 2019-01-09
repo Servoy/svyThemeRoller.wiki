@@ -33,14 +33,6 @@ For example you can change the value of the @main-color variable to use a differ
 
 The Servoy themes provides a set of utilities classes which can be applied to Servoy elements. See below the list of classes which can be used when the LESS theme is enabled.
 
-## Bootstrap 12Grid and Margins
-
-When nesting responsive form using tab/tabless panels, the inner form usually have an extra 15px margin left & right. To remove the margin set the styleClass margin-reset
-
-| class selector              | summary                   |
-| :---------------------------- | :------------------------ |
-| margin-reset | to be used on tabs/tabless when containing a nested responsive form having row has top layout container |
-
 ## General
 
 | class selector              | summary                   |
@@ -170,3 +162,12 @@ Selector applicables on buttons
 | input-group-sm | sets a min height of 30px to the left and right inline group containers. applicable only to the inline-group 12 Grid layout  |
 | input-group-md | sets a min height of 34px to the left and right inline group containers. applicable only to the inline-group 12 Grid layout  |
 | input-group-lg | sets a min height of 44px to the left and right inline group containers. applicable only to the inline-group 12 Grid layout  |
+
+
+## Bootstrap 12Grid and Margins
+
+When nesting responsive form using tab/tabless panels, the inner form usually have an extra 15px margin left & right. To remove the margin set the styleClass margin-reset
+
+| class selector              | summary                   |
+| :---------------------------- | :------------------------ |
+| margin-reset | to be used on tabs/tabless when containing a nested responsive form having row has top layout container |
