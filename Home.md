@@ -45,15 +45,20 @@ The Servoy themes provides a set of utilities classes which can be applied to Se
 | width-auto | |
 | no-border | |
 | border-default | |
+| border-_brand_ | See [Colors & Branded classes](##Colors&Brandedclasses) |
 | border-top,border-bottom,border-right,border-left | |
 | margin-10 | |
 | margin-top-10,bottom,left,right | |
+| margin-15 | |
+| margin-top-15,bottom,left,right | |
 | margin-20 | |
 | margin-top-20,bottom,left,right | |
 | margin-30 | |
 | margin-top-30,bottom,left,right | |
 | padding-10 | |
 | padding-top-10,bottom,left,right | |
+| padding-15 | |
+| padding-top-15,bottom,left,right | |
 | padding-20 | |
 | padding-top-20,bottom,left,right | |
 | padding-30 | |
@@ -84,6 +89,7 @@ Branding colors can be used in different class selectors, the following class se
 | class selector              | summary                   |
 | :---------------------------- | :------------------------ |
 | bg-primary | sets the background color (and default color) |
+| border-primary | sets the border color |
 | btn-primary | sets the style of a button (background & color) |
 | btn-primary-outline | sets the style of a button (color & background) |
 | text-primary | sets the color of a text |
@@ -149,12 +155,17 @@ Selector applicables on buttons
 | :---------------------------- | :------------------------ |
 | navbar-default |  |
 
+## Tables
+
+| Tables class selector         | summary                   |
+| :---------------------------- | :------------------------ |
+| no-row-selected | remove the highlighted color for the selected row of a table. Since 2019.06 |
 
 ## NG Grids
 
 | NG Grids class selector         | summary                   |
 | :---------------------------- | :------------------------ |
-| ag-theme-servoy |  |
+| ag-theme-servoy | A new theme to be used for the NG Grid components. Using this theme is possible to make use of the ng-table* style selectors which are not applied for other themes of the NG Grid components. Since 2019.06 |
 
 # 12 Grid Layout Containers
 
