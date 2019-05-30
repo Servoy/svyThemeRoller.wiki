@@ -45,7 +45,7 @@ The Servoy themes provides a set of utilities classes which can be applied to Se
 | width-auto | |
 | no-border | |
 | border-default | |
-| border-_brand_ | See [Colors & Branded classes](##Colors&Brandedclasses) |
+| border-_brand_ | See [Colors & Branded classes](#colors--branded-classes) |
 | border-top,border-bottom,border-right,border-left | |
 | margin-10 | |
 | margin-top-10,bottom,left,right | |
