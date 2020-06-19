@@ -160,6 +160,9 @@ Selector applicables on buttons
 | Tables class selector         | summary                   |
 | :---------------------------- | :------------------------ |
 | no-row-selected | remove the highlighted color for the selected row of a table. Since 2019.06 |
+| align-left | can be applied to the column styleClass or header styleClass; align the content of the column or of the header to the left. Since 2020.06 |
+| align-center | can be applied to the column styleClass or header styleClass; align the content of the column or of the header to the center. Since 2020.06 |
+| align-right | can be applied to the column styleClass or header styleClass; align the content of the column or of the header to the right. Since 2020.06 |
 
 ## NG Grids
 
