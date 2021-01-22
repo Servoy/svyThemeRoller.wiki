@@ -91,7 +91,7 @@ Branding colors can be used in different class selectors, the following class se
 | bg-primary | sets the background color (and default color) |
 | border-primary | sets the border color |
 | btn-primary | sets the style of a button (background & color) |
-| btn-primary-outline | sets the style of a button (color & background) |
+| btn-outline-primary | sets the style of a button (color & background) |
 | text-primary | sets the color of a text |
 | form-primary | sets the background color of an input field |
 
