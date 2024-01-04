@@ -29,44 +29,6 @@ The custom_servoy_theme_properties.less file can be used to configure the theme 
 To open the Servoy Theme Properties editor select in the context menu ( right-click ) of the active solution the entry "Configure the theme".
 Alternatevely you can find the custom_servoy_theme_properties.less in the solution's Media node; double-click it to open the Theme editor.
 
-## Custom style
-
-Your solution .less file may contain your own css/less styles and using variables from the properties.less file is allowed. Here you can also add your own .less variables which can be used in your own less style.
-
-Example
-
-```
-@import 'custom_servoy_theme_properties.less';
-
-// Add your custom less/css to this file you can use the same less properties that are specified in the above properties.less 
-
-/* Secondary background color, re-use theme variables to create new styles */
-.bg-secondary {
-	background-color: @secondary-color;
-	color: @secondary-color-inverse;
-}
-
-a.bg-secondary:hover {
-	background-color: @secondary-color-light;
-	color: @secondary-color-inverse;
-}
-
-// new less variable
-@brand-fourth: #F6B900;
-
-/* Fourth variation for a background-color using new less variables */
-.bg-fourth {
-	background-color: @brand-fourth;
-	color: @text-color;
-}
-
-a.bg-fourth:hover {
-	background-color: @brand-fourth;
-	color: @text-color;
-}
-
-```
-
 ### Theme version
 
 Every new version of Servoy may come with an updated version of the Theme, offering theme enhancements and fixes;
@@ -503,3 +465,41 @@ Default value are respectevely 10px, 20px, 30px. Changing the box size propertie
 | Box size 10 | Changing the value will affect the margin-10 and padding-10 helpers! |
 | Box size 20 | Changing the value will affect the margin-20 and padding-20 helpers! |
 | Box size 30 | Changing the value will affect the margin-30 and padding-30 helpers! |
+
+## Custom style
+
+Your solution .less file may contain your own css/less styles and using variables from the properties.less file is allowed. Here you can also add your own .less variables which can be used in your own less style.
+
+Example
+
+```
+@import 'custom_servoy_theme_properties.less';
+
+// Add your custom less/css to this file you can use the same less properties that are specified in the above properties.less 
+
+/* Secondary background color, re-use theme variables to create new styles */
+.bg-secondary {
+	background-color: @secondary-color;
+	color: @secondary-color-inverse;
+}
+
+a.bg-secondary:hover {
+	background-color: @secondary-color-light;
+	color: @secondary-color-inverse;
+}
+
+// new less variable
+@brand-fourth: #F6B900;
+
+/* Fourth variation for a background-color using new less variables */
+.bg-fourth {
+	background-color: @brand-fourth;
+	color: @text-color;
+}
+
+a.bg-fourth:hover {
+	background-color: @brand-fourth;
+	color: @text-color;
+}
+
+```
